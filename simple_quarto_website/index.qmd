@@ -1,0 +1,99 @@
+---
+title: "Elliptic Curves: A Mini Demo"
+toc: true
+bibliography: reference.bib
+---
+
+# Overview
+
+Elliptic curves (ECs) are smooth projective curves of genus one with a specified rational point.  
+They play a central role in number theory, algebraic geometry, and modern cryptography.  
+
+
+
+# Two-Column Snapshot
+
+::: columns
+::: column
+**Classical form.** Over a field $(K)$ with $K^2$, an EC can be written as the (short) Weierstrass equation  
+$y^2 = x^3+ax+b$ with discriminant $\Delta = -16(4a^3+27b^2)\neq 0$.
+:::
+::: column
+**Arithmetic.** The set \(E(K)\) of \(K\)-rational points forms an abelian group.  
+The group law is defined geometrically by drawing a line, reflecting the third intersection point, etc.
+:::
+:::
+
+# Quick Bullet Points
+- Group law: associative, identity is $\mathcal{O}$ (point at infinity), inverses via reflection.  
+- **Torsion** points satisfy $nP=\mathcal{O}$ for some $n\ge 1$.  
+- Applications: integer factorization (ECM), primality proving, **ECC** cryptography, pairings.
+- The torsion subgroup of an elliptic curve can vary depending on the base field.[^torsion-note]
+
+[^torsion-note]: The torsion subgroup $A_\tau$ of an abelian group $A$ is the subgroup of A consisting of all elements that have finite order
+
+
+# A Tiny Markdown Table
+
+| Object            | Notation           | Example                      |
+|------------------:|:------------------:|:-----------------------------|
+| Curve (short form)| $y^2=x^3+ax+b$   | $y^2=x^3-3x+5$             |
+| Discriminant      | $\Delta$         | $-16(4a^3+27b^2)$          |
+| j-invariant       | $j$              | $1728\frac{4a^3}{4a^3+27b^2}$ |
+
+# Inline Math
+
+The group has identity $\mathcal{O}$ and for $P\neq \mathcal{O}$, the inverse is $-P=(x,-y)$.
+
+# Block Math
+
+$$
+\begin{aligned}
+E(\mathbb{Q}) &\cong E(\mathbb{Q})_{\text{tors}} \;\oplus\; \mathbb{Z}^{\,r},\\
+&\text{(Mordell–Weil decomposition with rank } r\text{).}
+\end{aligned}
+$$
+
+# A Short Quote
+
+
+> **Theorem 1 (Kenku–Momose; Kamienny).**  
+> Let \(K\) be a quadratic field and \(E\) an elliptic curve over \(K\).  
+> Then the torsion subgroup \(E(K)_{\mathrm{tors}}\) of \(E(K)\) is isomorphic to one of the following 26 groups:
+>
+> $$
+> \mathbb{Z}/m\mathbb{Z},\quad 1\le m\le 18,\; m\neq 17;
+> $$
+> $$
+> \mathbb{Z}/2\mathbb{Z}\oplus \mathbb{Z}/2m\mathbb{Z},\quad 1\le m\le 6;
+> $$
+> $$
+> \mathbb{Z}/3\mathbb{Z}\oplus \mathbb{Z}/3m\mathbb{Z},\quad m=1,2;
+> $$
+> $$
+> \mathbb{Z}/4\mathbb{Z}\oplus \mathbb{Z}/4\mathbb{Z}.
+> $$
+>
+> See [@kamienny2011torsion] for context.
+
+# Images
+
+
+
+Here are two elliptic curve related images:
+
+![Three points on a line sum to zero.](images/myimage1.png)
+
+![Zero is the point at in nity.](images/myimage2.png)
+
+
+# Video Example
+
+<iframe width="560" height="315"
+  src="https://www.youtube.com/embed/i_jA761hscE"
+  title="Computerphile: Elliptic Curves explained"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe>
+

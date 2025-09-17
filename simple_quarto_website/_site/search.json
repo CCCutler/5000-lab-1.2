@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Elliptic Curves: A Mini Demo",
+    "section": "",
+    "text": "Elliptic curves (ECs) are smooth projective curves of genus one with a specified rational point.\nThey play a central role in number theory, algebraic geometry, and modern cryptography."
+  },
+  {
+    "objectID": "index.html#footnotes",
+    "href": "index.html#footnotes",
+    "title": "Elliptic Curves: A Mini Demo",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThe torsion subgroup \\(A_\\tau\\) of an abelian group \\(A\\) is the subgroup of A consisting of all elements that have finite order↩︎"
+  },
+  {
+    "objectID": "slides/slides.html#elliptic-curves-overview",
+    "href": "slides/slides.html#elliptic-curves-overview",
+    "title": "Elliptic Curves — Mini Slides",
+    "section": "Elliptic Curves: Overview",
+    "text": "Elliptic Curves: Overview\n\nShort Weierstrass form \\(y^2 = x^3 + ax + b\\), with discriminant \\(\\Delta \\neq 0\\).\nGroup law on \\(E(K)\\): identity \\(\\mathcal{O}\\), inverses by reflection, chords/tangents define addition.\nApplications: ECC, integer factorization (ECM), arithmetic geometry."
+  },
+  {
+    "objectID": "slides/slides.html#rational-points-in-genus-0-and-1",
+    "href": "slides/slides.html#rational-points-in-genus-0-and-1",
+    "title": "Elliptic Curves — Mini Slides",
+    "section": "Rational points in genus 0 and 1",
+    "text": "Rational points in genus 0 and 1"
+  },
+  {
+    "objectID": "slides/slides.html#torsion-over-quadratic-fields",
+    "href": "slides/slides.html#torsion-over-quadratic-fields",
+    "title": "Elliptic Curves — Mini Slides",
+    "section": "Torsion over Quadratic Fields",
+    "text": "Torsion over Quadratic Fields\nTheorem 1 (Kenku–Momose; Kamienny).\nLet \\(K\\) be a quadratic field and \\(E\\) an elliptic curve over \\(K\\).\nThen \\(E(K)_{\\mathrm{tors}}\\) is isomorphic to one of 26 groups: \\[\n\\mathbb{Z}/m\\mathbb{Z}\\ (1\\le m\\le 18,\\ m\\ne 17),\\quad\n\\mathbb{Z}/2\\mathbb{Z}\\oplus \\mathbb{Z}/2m\\mathbb{Z}\\ (1\\le m\\le 6),\\\\\n\\mathbb{Z}/3\\mathbb{Z}\\oplus \\mathbb{Z}/3m\\mathbb{Z}\\ (m=1,2),\\quad\n\\mathbb{Z}/4\\mathbb{Z}\\oplus \\mathbb{Z}/4\\mathbb{Z}.\n\\] See (Kamienny and Najman 2011) for context.\n\n\n\n\n\nKamienny, Sheldon, and Filip Najman. 2011. “Torsion Groups of Elliptic Curves over Quadratic Fields.” arXiv Preprint arXiv:1103.5906."
+  }
+]
